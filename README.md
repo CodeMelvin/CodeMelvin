@@ -2,15 +2,25 @@
 
 <img src="assets/greeting.svg" width="100%" alt="はじめまして, nice to meet you">
 
-I'm **Melvin Wijaya Susanto**, with a background in Informatics. There are three things I enjoy most:
+### I'm Melvin Wijaya Susanto
+
+I have a background in Informatics. There are three things I enjoy most:
 
 <img src="assets/focus.svg" width="100%" alt="Websites, Bug Hunting, AI and Data">
 
-**Building websites.** From the screen people see to the API and database behind it.
+### Building websites
 
-**Finding bugs.** I test the unexpected, write down what breaks, then track down the cause.
+From the screen people see to the API and database behind it.
 
-**Keeping up with AI.** I try new models and build projects with deep learning, from computer vision to data analysis.
+### Finding bugs
+
+I test the unexpected, write down what breaks, then track down the cause.
+
+### Keeping up with AI
+
+I try new models and build projects with deep learning, from computer vision to data analysis.
+
+### Let's work together
 
 I'm ready to work and collaborate. You can reach me through:
 
