@@ -14,8 +14,7 @@
 </p>
 
 <p>
-  <a href="mailto:vinsjob90@gmail.com"><img src="assets/email.svg" width="49%" alt="Email"></a>
-  <a href="https://id.linkedin.com/in/melvin-wijaya-susanto"><img src="assets/linkedin.svg" width="49%" align="right" alt="LinkedIn"></a>
+  <a href="mailto:vinsjob90@gmail.com"><img src="assets/email.svg" width="50%" alt="Email"></a><a href="https://id.linkedin.com/in/melvin-wijaya-susanto"><img src="assets/linkedin.svg" width="50%" alt="LinkedIn"></a>
 </p>
 
 <p>
